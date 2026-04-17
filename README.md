@@ -1,7 +1,7 @@
 # 🛡️ ToxiGuard — Toxic Content Filter & Cyberbullying Detector
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.9+-blue?logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-1.50+-red?logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/HuggingFace-Transformers-yellow?logo=huggingface&logoColor=white" />
   <img src="https://img.shields.io/badge/Model-toxic--bert-green" />
